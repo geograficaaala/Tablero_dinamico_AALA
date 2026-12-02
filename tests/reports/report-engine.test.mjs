@@ -70,7 +70,7 @@ test('Tul conserva la ausencia de metros nuevos y las jornadas documentadas',()=
 
 test('rechaza meses inválidos o sin corte publicado',()=>{
   assert.throws(()=>assertPeriod('2026-13'),/válido/);
-  assert.throws(()=>build('atitlan_recicla','2026-11'),/No hay un corte/);
+  assert.throws(()=>build('atitlan_recicla','2026-12'),/No hay un corte/);
   assert.equal(periodName('2026-02'),'Febrero de 2026');
 });
 
