@@ -50,6 +50,11 @@
       "anio": 2026,
       "mes_num": 10,
       "mes": "OCT"
+    },
+    {
+      "anio": 2026,
+      "mes_num": 11,
+      "mes": "NOV"
     }
   ],
   "metrics": {
@@ -865,6 +870,86 @@
         "surusic_ventas": 9.787,
         "surusic_vidrio": null
       }
+    },
+    "2026|11": {
+      "monthly": {
+        "materiales_generales": 1874.74,
+        "pet": 156.42,
+        "vidrio": 1023.115,
+        "ingreso_bruto_total": 38933.2,
+        "ingreso_bruto_mujeres": 36548.32,
+        "ingreso_bruto_municipalidades": 2384.88,
+        "ingreso_diario_lideresa": 243.655467,
+        "participacion_actividades": 0.627119,
+        "participacion_comercializacion": 0.508475,
+        "surusic_ventas": 4660.0,
+        "surusic_vidrio": 88.0
+      },
+      "annual": {
+        "materiales_generales": 19496.27,
+        "pet": 1531.49,
+        "vidrio": 11089.92,
+        "ingreso_bruto_total": 414408.11,
+        "ingreso_bruto_mujeres": 383057.11,
+        "ingreso_bruto_municipalidades": 31351.0,
+        "ingreso_diario_lideresa": 216.501164,
+        "participacion_actividades": 0.719331,
+        "participacion_comercializacion": 0.563611,
+        "surusic_ventas": 58648.93,
+        "surusic_vidrio": 976.0
+      },
+      "shareMonthly": {
+        "materiales_generales": 1.0,
+        "pet": 1.0,
+        "vidrio": 1.0,
+        "ingreso_bruto_total": 1.0,
+        "ingreso_bruto_mujeres": 1.0,
+        "ingreso_bruto_municipalidades": 1.0,
+        "ingreso_diario_lideresa": null,
+        "participacion_actividades": null,
+        "participacion_comercializacion": null,
+        "surusic_ventas": 1.0,
+        "surusic_vidrio": 1.0
+      },
+      "shareAnnual": {
+        "materiales_generales": 1.0,
+        "pet": 1.0,
+        "vidrio": 1.0,
+        "ingreso_bruto_total": 1.0,
+        "ingreso_bruto_mujeres": 1.0,
+        "ingreso_bruto_municipalidades": 1.0,
+        "ingreso_diario_lideresa": null,
+        "participacion_actividades": null,
+        "participacion_comercializacion": null,
+        "surusic_ventas": 1.0,
+        "surusic_vidrio": 1.0
+      },
+      "progressMonthly": {
+        "materiales_generales": 1.150147,
+        "pet": 1.022353,
+        "vidrio": 1.005025,
+        "ingreso_bruto_total": 0.955956,
+        "ingreso_bruto_mujeres": 0.99709,
+        "ingreso_bruto_municipalidades": 0.585534,
+        "ingreso_diario_lideresa": 1.804855,
+        "participacion_actividades": 0.836158,
+        "participacion_comercializacion": 0.847458,
+        "surusic_ventas": 0.762684,
+        "surusic_vidrio": null
+      },
+      "progressAnnual": {
+        "materiales_generales": 1.087355,
+        "pet": 0.909976,
+        "vidrio": 0.990348,
+        "ingreso_bruto_total": 0.925024,
+        "ingreso_bruto_mujeres": 0.950031,
+        "ingreso_bruto_municipalidades": 0.699752,
+        "ingreso_diario_lideresa": 0.145792,
+        "participacion_actividades": 0.087192,
+        "participacion_comercializacion": 0.085396,
+        "surusic_ventas": 0.872622,
+        "surusic_vidrio": null
+      }
     }
   },
   "byZone": {
@@ -1665,6 +1750,86 @@
           "ingreso_diario_lideresa": 0.204068,
           "participacion_actividades": 0.071785,
           "participacion_comercializacion": 0.056902,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 836.67,
+          "pet": 60.95,
+          "vidrio": 399.79,
+          "ingreso_bruto_total": 17575.73,
+          "ingreso_bruto_mujeres": 17575.73,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 294.668833,
+          "participacion_actividades": 0.272727,
+          "participacion_comercializacion": 0.318182,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 9071.72,
+          "pet": 577.85,
+          "vidrio": 4615.42,
+          "ingreso_bruto_total": 189770.25,
+          "ingreso_bruto_mujeres": 189770.25,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 277.235757,
+          "participacion_actividades": 0.514233,
+          "participacion_comercializacion": 0.339302,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.446286,
+          "pet": 0.389656,
+          "vidrio": 0.390758,
+          "ingreso_bruto_total": 0.451433,
+          "ingreso_bruto_mujeres": 0.48089,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.465305,
+          "pet": 0.377312,
+          "vidrio": 0.416182,
+          "ingreso_bruto_total": 0.457931,
+          "ingreso_bruto_mujeres": 0.49541,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.513294,
+          "pet": 0.398366,
+          "vidrio": 0.392721,
+          "ingreso_bruto_total": 0.43155,
+          "ingreso_bruto_mujeres": 0.479491,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 2.182732,
+          "participacion_actividades": 0.363636,
+          "participacion_comercializacion": 0.530303,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.505952,
+          "pet": 0.343345,
+          "vidrio": 0.412165,
+          "ingreso_bruto_total": 0.423597,
+          "ingreso_bruto_mujeres": 0.470655,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.186691,
+          "participacion_actividades": 0.062331,
+          "participacion_comercializacion": 0.051409,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
@@ -2470,6 +2635,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 262.85,
+          "pet": 14.58,
+          "vidrio": 166.35,
+          "ingreso_bruto_total": 4712.57,
+          "ingreso_bruto_mujeres": 2988.97,
+          "ingreso_bruto_municipalidades": 1723.6,
+          "ingreso_diario_lideresa": 91.644667,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.8,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 2251.73,
+          "pet": 162.8,
+          "vidrio": 1577.79,
+          "ingreso_bruto_total": 43760.14,
+          "ingreso_bruto_mujeres": 23724.71,
+          "ingreso_bruto_municipalidades": 20035.43,
+          "ingreso_diario_lideresa": 57.929252,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.892929,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.140206,
+          "pet": 0.093211,
+          "vidrio": 0.162592,
+          "ingreso_bruto_total": 0.121042,
+          "ingreso_bruto_mujeres": 0.081781,
+          "ingreso_bruto_municipalidades": 0.72272,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.115495,
+          "pet": 0.106302,
+          "vidrio": 0.142272,
+          "ingreso_bruto_total": 0.105597,
+          "ingreso_bruto_mujeres": 0.061935,
+          "ingreso_bruto_municipalidades": 0.639068,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.161258,
+          "pet": 0.095294,
+          "vidrio": 0.163409,
+          "ingreso_bruto_total": 0.115711,
+          "ingreso_bruto_mujeres": 0.081543,
+          "ingreso_bruto_municipalidades": 0.423177,
+          "ingreso_diario_lideresa": 0.678849,
+          "participacion_actividades": 1.333333,
+          "participacion_comercializacion": 1.333333,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.125584,
+          "pet": 0.096732,
+          "vidrio": 0.140899,
+          "ingreso_bruto_total": 0.09768,
+          "ingreso_bruto_mujeres": 0.05884,
+          "ingreso_bruto_municipalidades": 0.447189,
+          "ingreso_diario_lideresa": 0.03901,
+          "participacion_actividades": 0.121212,
+          "participacion_comercializacion": 0.135292,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "Tzolojya": {
@@ -3272,6 +3517,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 239.9,
+          "pet": 16.34,
+          "vidrio": 123.75,
+          "ingreso_bruto_total": 4948.4,
+          "ingreso_bruto_mujeres": 4287.12,
+          "ingreso_bruto_municipalidades": 661.28,
+          "ingreso_diario_lideresa": 165.866667,
+          "participacion_actividades": 0.642857,
+          "participacion_comercializacion": 0.285714,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 2724.29,
+          "pet": 179.49,
+          "vidrio": 1469.36,
+          "ingreso_bruto_total": 55617.12,
+          "ingreso_bruto_mujeres": 44301.55,
+          "ingreso_bruto_municipalidades": 11315.57,
+          "ingreso_diario_lideresa": 159.534704,
+          "participacion_actividades": 0.642857,
+          "participacion_comercializacion": 0.331169,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.127964,
+          "pet": 0.104462,
+          "vidrio": 0.120954,
+          "ingreso_bruto_total": 0.1271,
+          "ingreso_bruto_mujeres": 0.1173,
+          "ingreso_bruto_municipalidades": 0.27728,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.139734,
+          "pet": 0.1172,
+          "vidrio": 0.132495,
+          "ingreso_bruto_total": 0.134209,
+          "ingreso_bruto_mujeres": 0.115653,
+          "ingreso_bruto_municipalidades": 0.360932,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.147178,
+          "pet": 0.106797,
+          "vidrio": 0.121562,
+          "ingreso_bruto_total": 0.121502,
+          "ingreso_bruto_mujeres": 0.116959,
+          "ingreso_bruto_municipalidades": 0.162357,
+          "ingreso_diario_lideresa": 1.228642,
+          "participacion_actividades": 0.857143,
+          "participacion_comercializacion": 0.47619,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.15194,
+          "pet": 0.106649,
+          "vidrio": 0.131216,
+          "ingreso_bruto_total": 0.124146,
+          "ingreso_bruto_mujeres": 0.109874,
+          "ingreso_bruto_municipalidades": 0.252563,
+          "ingreso_diario_lideresa": 0.107431,
+          "participacion_actividades": 0.077922,
+          "participacion_comercializacion": 0.050177,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "Zona Sur": {
@@ -4071,6 +4396,86 @@
           "ingreso_diario_lideresa": 0.143189,
           "participacion_actividades": 0.125128,
           "participacion_comercializacion": 0.153606,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 535.32,
+          "pet": 64.55,
+          "vidrio": 333.225,
+          "ingreso_bruto_total": 11696.5,
+          "ingreso_bruto_mujeres": 11696.5,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 251.722917,
+          "participacion_actividades": 0.923077,
+          "participacion_comercializacion": 0.692308,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 5448.53,
+          "pet": 611.35,
+          "vidrio": 3427.35,
+          "ingreso_bruto_total": 125260.6,
+          "ingreso_bruto_mujeres": 125260.6,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 198.616375,
+          "participacion_actividades": 0.937063,
+          "participacion_comercializacion": 0.900787,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.285544,
+          "pet": 0.412671,
+          "vidrio": 0.325697,
+          "ingreso_bruto_total": 0.300425,
+          "ingreso_bruto_mujeres": 0.320028,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.279465,
+          "pet": 0.399186,
+          "vidrio": 0.309051,
+          "ingreso_bruto_total": 0.302264,
+          "ingreso_bruto_mujeres": 0.327002,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.328417,
+          "pet": 0.421895,
+          "vidrio": 0.327333,
+          "ingreso_bruto_total": 0.287193,
+          "ingreso_bruto_mujeres": 0.319097,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 1.864614,
+          "participacion_actividades": 1.230769,
+          "participacion_comercializacion": 1.153846,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.303878,
+          "pet": 0.36325,
+          "vidrio": 0.306068,
+          "ingreso_bruto_total": 0.279601,
+          "ingreso_bruto_mujeres": 0.310662,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.133748,
+          "participacion_actividades": 0.113583,
+          "participacion_comercializacion": 0.136483,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
@@ -4878,6 +5283,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 253.92,
+          "pet": 6.55,
+          "vidrio": 230.225,
+          "ingreso_bruto_total": 4822.75,
+          "ingreso_bruto_mujeres": 4822.75,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 159.758333,
+          "participacion_actividades": 0.875,
+          "participacion_comercializacion": 0.75,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 2436.05,
+          "pet": 60.75,
+          "vidrio": 2196.05,
+          "ingreso_bruto_total": 49934.4,
+          "ingreso_bruto_mujeres": 49934.4,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 132.898967,
+          "participacion_actividades": 0.909091,
+          "participacion_comercializacion": 0.876263,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.135443,
+          "pet": 0.041874,
+          "vidrio": 0.225024,
+          "ingreso_bruto_total": 0.123872,
+          "ingreso_bruto_mujeres": 0.131955,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.12495,
+          "pet": 0.039667,
+          "vidrio": 0.198022,
+          "ingreso_bruto_total": 0.120496,
+          "ingreso_bruto_mujeres": 0.130358,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.155779,
+          "pet": 0.04281,
+          "vidrio": 0.226154,
+          "ingreso_bruto_total": 0.118417,
+          "ingreso_bruto_mujeres": 0.131571,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 1.183395,
+          "participacion_actividades": 1.166667,
+          "participacion_comercializacion": 1.25,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.135864,
+          "pet": 0.036096,
+          "vidrio": 0.196111,
+          "ingreso_bruto_total": 0.111461,
+          "ingreso_bruto_mujeres": 0.123844,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.089494,
+          "participacion_actividades": 0.110193,
+          "participacion_comercializacion": 0.132767,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "San Lucas Tolimán": {
@@ -5677,6 +6162,86 @@
           "ingreso_diario_lideresa": 0.189925,
           "participacion_actividades": 0.131111,
           "participacion_comercializacion": 0.161984,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 281.4,
+          "pet": 58.0,
+          "vidrio": 103.0,
+          "ingreso_bruto_total": 6873.75,
+          "ingreso_bruto_mujeres": 6873.75,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 343.6875,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.8,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 3012.48,
+          "pet": 550.6,
+          "vidrio": 1231.3,
+          "ingreso_bruto_total": 75326.2,
+          "ingreso_bruto_mujeres": 75326.2,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 264.333783,
+          "participacion_actividades": 0.984848,
+          "participacion_comercializacion": 0.956277,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.150101,
+          "pet": 0.370797,
+          "vidrio": 0.100673,
+          "ingreso_bruto_total": 0.176552,
+          "ingreso_bruto_mujeres": 0.188073,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.154516,
+          "pet": 0.359519,
+          "vidrio": 0.111029,
+          "ingreso_bruto_total": 0.181768,
+          "ingreso_bruto_mujeres": 0.196645,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.172638,
+          "pet": 0.379085,
+          "vidrio": 0.101179,
+          "ingreso_bruto_total": 0.168776,
+          "ingreso_bruto_mujeres": 0.187526,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 2.545833,
+          "participacion_actividades": 1.333333,
+          "participacion_comercializacion": 1.333333,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.168013,
+          "pet": 0.327154,
+          "vidrio": 0.109957,
+          "ingreso_bruto_total": 0.16814,
+          "ingreso_bruto_mujeres": 0.186819,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.178003,
+          "participacion_actividades": 0.119376,
+          "participacion_comercializacion": 0.14489,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
@@ -6482,6 +7047,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 134.58,
+          "pet": 9.29,
+          "vidrio": 40.66,
+          "ingreso_bruto_total": 2623.14,
+          "ingreso_bruto_mujeres": 2623.14,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 260.604,
+          "participacion_actividades": 0.833333,
+          "participacion_comercializacion": 0.333333,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 1490.93,
+          "pet": 85.97,
+          "vidrio": 497.54,
+          "ingreso_bruto_total": 27822.31,
+          "ingreso_bruto_mujeres": 25340.79,
+          "ingreso_bruto_municipalidades": 2481.52,
+          "ingreso_diario_lideresa": 267.161409,
+          "participacion_actividades": 0.833333,
+          "participacion_comercializacion": 0.242424,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.071786,
+          "pet": 0.059391,
+          "vidrio": 0.039741,
+          "ingreso_bruto_total": 0.067375,
+          "ingreso_bruto_mujeres": 0.071772,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.076473,
+          "pet": 0.056135,
+          "vidrio": 0.044864,
+          "ingreso_bruto_total": 0.067137,
+          "ingreso_bruto_mujeres": 0.066154,
+          "ingreso_bruto_municipalidades": 0.079153,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.082564,
+          "pet": 0.060719,
+          "vidrio": 0.039941,
+          "ingreso_bruto_total": 0.064408,
+          "ingreso_bruto_mujeres": 0.071563,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 1.9304,
+          "participacion_actividades": 1.111111,
+          "participacion_comercializacion": 0.555556,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.083153,
+          "pet": 0.051081,
+          "vidrio": 0.044431,
+          "ingreso_bruto_total": 0.062104,
+          "ingreso_bruto_mujeres": 0.062848,
+          "ingreso_bruto_municipalidades": 0.055387,
+          "ingreso_diario_lideresa": 0.179907,
+          "participacion_actividades": 0.10101,
+          "participacion_comercializacion": 0.036731,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "San Andrés Semetabaj": {
@@ -7281,6 +7926,86 @@
           "ingreso_diario_lideresa": 0.078423,
           "participacion_actividades": 0.044444,
           "participacion_comercializacion": 0.05,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 35.47,
+          "pet": 1.66,
+          "vidrio": 25.75,
+          "ingreso_bruto_total": 705.98,
+          "ingreso_bruto_mujeres": 705.98,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 141.196,
+          "participacion_actividades": 0.333333,
+          "participacion_comercializacion": 0.333333,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 288.08,
+          "pet": 13.48,
+          "vidrio": 203.69,
+          "ingreso_bruto_total": 6018.7,
+          "ingreso_bruto_mujeres": 6018.7,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 109.081818,
+          "participacion_actividades": 0.333333,
+          "participacion_comercializacion": 0.30303,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.01892,
+          "pet": 0.010612,
+          "vidrio": 0.025168,
+          "ingreso_bruto_total": 0.018133,
+          "ingreso_bruto_mujeres": 0.019316,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.014776,
+          "pet": 0.008802,
+          "vidrio": 0.018367,
+          "ingreso_bruto_total": 0.014524,
+          "ingreso_bruto_mujeres": 0.015712,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.021761,
+          "pet": 0.01085,
+          "vidrio": 0.025295,
+          "ingreso_bruto_total": 0.017334,
+          "ingreso_bruto_mujeres": 0.01926,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 1.045896,
+          "participacion_actividades": 0.444444,
+          "participacion_comercializacion": 0.555556,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.016067,
+          "pet": 0.00801,
+          "vidrio": 0.01819,
+          "ingreso_bruto_total": 0.013435,
+          "ingreso_bruto_mujeres": 0.014927,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.073456,
+          "participacion_actividades": 0.040404,
+          "participacion_comercializacion": 0.045914,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
@@ -8086,6 +8811,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 43.3,
+          "pet": 0.3,
+          "vidrio": 43.0,
+          "ingreso_bruto_total": 958.0,
+          "ingreso_bruto_mujeres": 958.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 95.8,
+          "participacion_actividades": 0.6,
+          "participacion_comercializacion": 0.4,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 588.22,
+          "pet": 2.2,
+          "vidrio": 579.33,
+          "ingreso_bruto_total": 12942.06,
+          "ingreso_bruto_mujeres": 12942.06,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 96.174,
+          "participacion_actividades": 0.6,
+          "participacion_comercializacion": 0.472727,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.023097,
+          "pet": 0.001918,
+          "vidrio": 0.042029,
+          "ingreso_bruto_total": 0.024606,
+          "ingreso_bruto_mujeres": 0.026212,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.030171,
+          "pet": 0.001437,
+          "vidrio": 0.052239,
+          "ingreso_bruto_total": 0.03123,
+          "ingreso_bruto_mujeres": 0.033786,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.026564,
+          "pet": 0.001961,
+          "vidrio": 0.04224,
+          "ingreso_bruto_total": 0.023522,
+          "ingreso_bruto_mujeres": 0.026136,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.70963,
+          "participacion_actividades": 0.8,
+          "participacion_comercializacion": 0.666667,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.032806,
+          "pet": 0.001307,
+          "vidrio": 0.051735,
+          "ingreso_bruto_total": 0.028889,
+          "ingreso_bruto_mujeres": 0.032098,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.064764,
+          "participacion_actividades": 0.072727,
+          "participacion_comercializacion": 0.071625,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "Santa María Visitación": {
@@ -8882,6 +9687,86 @@
           "ingreso_bruto_total": 0.005499,
           "ingreso_bruto_mujeres": 0.0,
           "ingreso_bruto_municipalidades": 0.054981,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 6.1,
+          "pet": 2.6,
+          "vidrio": 2.75,
+          "ingreso_bruto_total": 187.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 187.0,
+          "ingreso_diario_lideresa": 0,
+          "participacion_actividades": 0,
+          "participacion_comercializacion": 0,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 78.61,
+          "pet": 32.8,
+          "vidrio": 28.19,
+          "ingreso_bruto_total": 2426.38,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 2426.38,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.003254,
+          "pet": 0.016622,
+          "vidrio": 0.002688,
+          "ingreso_bruto_total": 0.004803,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.078411,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.004032,
+          "pet": 0.021417,
+          "vidrio": 0.002542,
+          "ingreso_bruto_total": 0.005855,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.077394,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.003742,
+          "pet": 0.016993,
+          "vidrio": 0.002701,
+          "ingreso_bruto_total": 0.004592,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.045912,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.004384,
+          "pet": 0.019489,
+          "vidrio": 0.002517,
+          "ingreso_bruto_total": 0.005416,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.054157,
           "ingreso_diario_lideresa": 0.0,
           "participacion_actividades": 0.0,
           "participacion_comercializacion": 0.0,
@@ -9690,6 +10575,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 20.45,
+          "pet": 2.49,
+          "vidrio": 11.59,
+          "ingreso_bruto_total": 474.28,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 474.28,
+          "ingreso_diario_lideresa": 0,
+          "participacion_actividades": 0,
+          "participacion_comercializacion": 0,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 278.45,
+          "pet": 45.04,
+          "vidrio": 160.61,
+          "ingreso_bruto_total": 6407.67,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 6407.67,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.010908,
+          "pet": 0.015919,
+          "vidrio": 0.011328,
+          "ingreso_bruto_total": 0.012182,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.19887,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.014282,
+          "pet": 0.029409,
+          "vidrio": 0.014483,
+          "ingreso_bruto_total": 0.015462,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.204385,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.012546,
+          "pet": 0.016275,
+          "vidrio": 0.011385,
+          "ingreso_bruto_total": 0.011645,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.116445,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.01553,
+          "pet": 0.026762,
+          "vidrio": 0.014343,
+          "ingreso_bruto_total": 0.014303,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.143019,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "San Antonio Palopó": {
@@ -10488,6 +11453,86 @@
           "ingreso_bruto_municipalidades": 0.0,
           "ingreso_diario_lideresa": 0.0,
           "participacion_actividades": 0.053333,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 0.0,
+          "pet": 0.0,
+          "vidrio": 0.0,
+          "ingreso_bruto_total": 0.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 0.0,
+          "pet": 0.0,
+          "vidrio": 0.0,
+          "ingreso_bruto_total": 0.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.363636,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.0,
+          "pet": 0.0,
+          "vidrio": 0.0,
+          "ingreso_bruto_total": 0.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.0,
+          "pet": 0.0,
+          "vidrio": 0.0,
+          "ingreso_bruto_total": 0.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.0,
+          "pet": 0.0,
+          "vidrio": 0.0,
+          "ingreso_bruto_total": 0.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.0,
+          "pet": 0.0,
+          "vidrio": 0.0,
+          "ingreso_bruto_total": 0.0,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.044077,
           "participacion_comercializacion": 0.0,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
@@ -11294,6 +12339,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 26.15,
+          "pet": 1.37,
+          "vidrio": 22.28,
+          "ingreso_bruto_total": 504.4,
+          "ingreso_bruto_mujeres": 504.4,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 50.44,
+          "participacion_actividades": 0.25,
+          "participacion_comercializacion": 0.5,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 235.74,
+          "pet": 11.01,
+          "vidrio": 198.37,
+          "ingreso_bruto_total": 4234.71,
+          "ingreso_bruto_mujeres": 4234.71,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 64.875273,
+          "participacion_actividades": 0.340909,
+          "participacion_comercializacion": 0.272727,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.013949,
+          "pet": 0.008758,
+          "vidrio": 0.021777,
+          "ingreso_bruto_total": 0.012956,
+          "ingreso_bruto_mujeres": 0.013801,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.012092,
+          "pet": 0.007189,
+          "vidrio": 0.017887,
+          "ingreso_bruto_total": 0.010219,
+          "ingreso_bruto_mujeres": 0.011055,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.016043,
+          "pet": 0.008954,
+          "vidrio": 0.021886,
+          "ingreso_bruto_total": 0.012385,
+          "ingreso_bruto_mujeres": 0.013761,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.37363,
+          "participacion_actividades": 0.333333,
+          "participacion_comercializacion": 0.833333,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.013148,
+          "pet": 0.006542,
+          "vidrio": 0.017715,
+          "ingreso_bruto_total": 0.009453,
+          "ingreso_bruto_mujeres": 0.010503,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.043687,
+          "participacion_actividades": 0.041322,
+          "participacion_comercializacion": 0.041322,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "San Juan La Laguna": {
@@ -12093,6 +13218,86 @@
           "ingreso_diario_lideresa": 0.052805,
           "participacion_actividades": 0.115556,
           "participacion_comercializacion": 0.083333,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 29.46,
+          "pet": 2.43,
+          "vidrio": 15.73,
+          "ingreso_bruto_total": 470.8,
+          "ingreso_bruto_mujeres": 470.8,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 23.54,
+          "participacion_actividades": 0.333333,
+          "participacion_comercializacion": 0.333333,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 569.64,
+          "pet": 14.96,
+          "vidrio": 432.84,
+          "ingreso_bruto_total": 10280.12,
+          "ingreso_bruto_mujeres": 10280.12,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 66.94647,
+          "participacion_actividades": 0.818182,
+          "participacion_comercializacion": 0.484848,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.015714,
+          "pet": 0.015535,
+          "vidrio": 0.015375,
+          "ingreso_bruto_total": 0.012093,
+          "ingreso_bruto_mujeres": 0.012882,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.029218,
+          "pet": 0.009768,
+          "vidrio": 0.03903,
+          "ingreso_bruto_total": 0.024807,
+          "ingreso_bruto_mujeres": 0.026837,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.018074,
+          "pet": 0.015882,
+          "vidrio": 0.015452,
+          "ingreso_bruto_total": 0.01156,
+          "ingreso_bruto_mujeres": 0.012844,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.17437,
+          "participacion_actividades": 0.444444,
+          "participacion_comercializacion": 0.555556,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.03177,
+          "pet": 0.008889,
+          "vidrio": 0.038653,
+          "ingreso_bruto_total": 0.022947,
+          "ingreso_bruto_mujeres": 0.025496,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.045082,
+          "participacion_actividades": 0.099174,
+          "participacion_comercializacion": 0.073462,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
@@ -12898,6 +14103,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 781.06,
+          "pet": 57.15,
+          "vidrio": 361.78,
+          "ingreso_bruto_total": 16600.53,
+          "ingreso_bruto_mujeres": 16600.53,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 810.0265,
+          "participacion_actividades": 0.363636,
+          "participacion_comercializacion": 0.363636,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 8266.34,
+          "pet": 551.88,
+          "vidrio": 3984.21,
+          "ingreso_bruto_total": 175255.42,
+          "ingreso_bruto_mujeres": 175255.42,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 671.503697,
+          "participacion_actividades": 0.479339,
+          "participacion_comercializacion": 0.421487,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.416623,
+          "pet": 0.365362,
+          "vidrio": 0.353606,
+          "ingreso_bruto_total": 0.426385,
+          "ingreso_bruto_mujeres": 0.454208,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.423996,
+          "pet": 0.360355,
+          "vidrio": 0.359264,
+          "ingreso_bruto_total": 0.422905,
+          "ingreso_bruto_mujeres": 0.457518,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.479178,
+          "pet": 0.373529,
+          "vidrio": 0.355383,
+          "ingreso_bruto_total": 0.407605,
+          "ingreso_bruto_mujeres": 0.452886,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 6.000196,
+          "participacion_actividades": 0.484848,
+          "participacion_comercializacion": 0.606061,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.461034,
+          "pet": 0.327914,
+          "vidrio": 0.355797,
+          "ingreso_bruto_total": 0.391198,
+          "ingreso_bruto_mujeres": 0.434656,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.452191,
+          "participacion_actividades": 0.058102,
+          "participacion_comercializacion": 0.063862,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "Jaibalito": {
@@ -13697,6 +14982,86 @@
           "ingreso_diario_lideresa": 0.03065,
           "participacion_actividades": 0.133333,
           "participacion_comercializacion": 0.141667,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 28.33,
+          "pet": 0.28,
+          "vidrio": 6.2,
+          "ingreso_bruto_total": 562.15,
+          "ingreso_bruto_mujeres": 562.15,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 112.43,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.5,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 186.3,
+          "pet": 8.28,
+          "vidrio": 68.9,
+          "ingreso_bruto_total": 3728.33,
+          "ingreso_bruto_mujeres": 3728.33,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 47.836909,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.818182,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.015111,
+          "pet": 0.00179,
+          "vidrio": 0.00606,
+          "ingreso_bruto_total": 0.014439,
+          "ingreso_bruto_mujeres": 0.015381,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.009556,
+          "pet": 0.005406,
+          "vidrio": 0.006213,
+          "ingreso_bruto_total": 0.008997,
+          "ingreso_bruto_mujeres": 0.009733,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.01738,
+          "pet": 0.00183,
+          "vidrio": 0.00609,
+          "ingreso_bruto_total": 0.013803,
+          "ingreso_bruto_mujeres": 0.015336,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.832815,
+          "participacion_actividades": 1.333333,
+          "participacion_comercializacion": 0.833333,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.01039,
+          "pet": 0.00492,
+          "vidrio": 0.006153,
+          "ingreso_bruto_total": 0.008322,
+          "ingreso_bruto_mujeres": 0.009247,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.032213,
+          "participacion_actividades": 0.121212,
+          "participacion_comercializacion": 0.123967,
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
@@ -14502,6 +15867,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 56.26,
+          "pet": 1.47,
+          "vidrio": 47.34,
+          "ingreso_bruto_total": 1090.52,
+          "ingreso_bruto_mujeres": 1090.52,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 109.052,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.666667,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 550.34,
+          "pet": 15.82,
+          "vidrio": 444.36,
+          "ingreso_bruto_total": 11021.76,
+          "ingreso_bruto_mujeres": 11021.76,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 88.900455,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 0.787879,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.030009,
+          "pet": 0.009398,
+          "vidrio": 0.04627,
+          "ingreso_bruto_total": 0.02801,
+          "ingreso_bruto_mujeres": 0.029838,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.028228,
+          "pet": 0.01033,
+          "vidrio": 0.040069,
+          "ingreso_bruto_total": 0.026596,
+          "ingreso_bruto_mujeres": 0.028773,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.034515,
+          "pet": 0.009608,
+          "vidrio": 0.046503,
+          "ingreso_bruto_total": 0.026776,
+          "ingreso_bruto_mujeres": 0.029751,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.807793,
+          "participacion_actividades": 1.333333,
+          "participacion_comercializacion": 1.111111,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.030694,
+          "pet": 0.0094,
+          "vidrio": 0.039682,
+          "ingreso_bruto_total": 0.024602,
+          "ingreso_bruto_mujeres": 0.027335,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.059866,
+          "participacion_actividades": 0.121212,
+          "participacion_comercializacion": 0.119376,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "Tzununá": {
@@ -15304,6 +16749,86 @@
           "surusic_ventas": 0.0,
           "surusic_vidrio": null
         }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 70.19,
+          "pet": 0.34,
+          "vidrio": 56.79,
+          "ingreso_bruto_total": 1336.3,
+          "ingreso_bruto_mujeres": 1336.3,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 53.452,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 1.0,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 441.08,
+          "pet": 8.73,
+          "vidrio": 378.67,
+          "ingreso_bruto_total": 8974.62,
+          "ingreso_bruto_mujeres": 8974.62,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 37.050391,
+          "participacion_actividades": 1.0,
+          "participacion_comercializacion": 1.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.03744,
+          "pet": 0.002174,
+          "vidrio": 0.055507,
+          "ingreso_bruto_total": 0.034323,
+          "ingreso_bruto_mujeres": 0.036563,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.022624,
+          "pet": 0.0057,
+          "vidrio": 0.034145,
+          "ingreso_bruto_total": 0.021656,
+          "ingreso_bruto_mujeres": 0.023429,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.043061,
+          "pet": 0.002222,
+          "vidrio": 0.055786,
+          "ingreso_bruto_total": 0.032811,
+          "ingreso_bruto_mujeres": 0.036456,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.395941,
+          "participacion_actividades": 1.333333,
+          "participacion_comercializacion": 1.666667,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.0246,
+          "pet": 0.005187,
+          "vidrio": 0.033816,
+          "ingreso_bruto_total": 0.020033,
+          "ingreso_bruto_mujeres": 0.022258,
+          "ingreso_bruto_municipalidades": 0.0,
+          "ingreso_diario_lideresa": 0.02495,
+          "participacion_actividades": 0.121212,
+          "participacion_comercializacion": 0.151515,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
       }
     },
     "San Marcos La Laguna": {
@@ -16100,6 +17625,86 @@
           "ingreso_bruto_total": 0.044962,
           "ingreso_bruto_mujeres": 0.0,
           "ingreso_bruto_municipalidades": 0.449591,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        }
+      },
+      "2026|11": {
+        "monthly": {
+          "materiales_generales": 108.07,
+          "pet": 12.49,
+          "vidrio": 56.02,
+          "ingreso_bruto_total": 1723.6,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 1723.6,
+          "ingreso_diario_lideresa": 0,
+          "participacion_actividades": 0,
+          "participacion_comercializacion": 0,
+          "surusic_ventas": 0,
+          "surusic_vidrio": 0
+        },
+        "annual": {
+          "materiales_generales": 1074.01,
+          "pet": 129.97,
+          "vidrio": 685.86,
+          "ingreso_bruto_total": 20035.43,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 20035.43,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareMonthly": {
+          "materiales_generales": 0.057645,
+          "pet": 0.079849,
+          "vidrio": 0.054754,
+          "ingreso_bruto_total": 0.044271,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.72272,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "shareAnnual": {
+          "materiales_generales": 0.055088,
+          "pet": 0.084865,
+          "vidrio": 0.061845,
+          "ingreso_bruto_total": 0.048347,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.639068,
+          "ingreso_diario_lideresa": null,
+          "participacion_actividades": null,
+          "participacion_comercializacion": null,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": 0.0
+        },
+        "progressMonthly": {
+          "materiales_generales": 0.066301,
+          "pet": 0.081634,
+          "vidrio": 0.055029,
+          "ingreso_bruto_total": 0.042321,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.423177,
+          "ingreso_diario_lideresa": 0.0,
+          "participacion_actividades": 0.0,
+          "participacion_comercializacion": 0.0,
+          "surusic_ventas": 0.0,
+          "surusic_vidrio": null
+        },
+        "progressAnnual": {
+          "materiales_generales": 0.0599,
+          "pet": 0.077225,
+          "vidrio": 0.061248,
+          "ingreso_bruto_total": 0.044722,
+          "ingreso_bruto_mujeres": 0.0,
+          "ingreso_bruto_municipalidades": 0.447189,
           "ingreso_diario_lideresa": 0.0,
           "participacion_actividades": 0.0,
           "participacion_comercializacion": 0.0,
