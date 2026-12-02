@@ -2398,5 +2398,40 @@
         }
       ]
     }
+  ],
+  "11": [
+    {
+      "latestLabel": "Noviembre",
+      "periodKey": "2026-11",
+      "score": 130.36526855121392,
+      "sourceSummary": "",
+      "id": "atitlan_recicla",
+      "metrics": [
+        {
+          "acumDisplay": "19,496.27 / 17,920 qq",
+          "pct": 108.79614955357142,
+          "pctDisplay": "108.8% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 108.79614955357142,
+          "monthlyDisplay": "1,874.74 / 1,630 qq en noviembre · 115.0%",
+          "monthlyPct": 115.01472392638036
+        },
+        {
+          "acumDisplay": "Q414,408.11 / Q448,000 GTQ",
+          "pct": 92.50181026785714,
+          "pctDisplay": "92.5% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 92.50181026785714,
+          "monthlyDisplay": "Q38,933.20 / Q40,727 GTQ en noviembre · 95.6%",
+          "monthlyPct": 95.59555086306382
+        },
+        {
+          "acumDisplay": "Q243.7 diarios por lideresa en noviembre",
+          "pct": 180.48553086419753,
+          "pctDisplay": "180.5% de cumplimiento frente a la meta mensual de Q135 diarios",
+          "barPct": 180.48553086419753,
+          "monthlyDisplay": "Q243.7 / Q135 diarios · 180.5%",
+          "monthlyPct": 180.48553086419753
+        }
+      ]
+    }
   ]
 }
