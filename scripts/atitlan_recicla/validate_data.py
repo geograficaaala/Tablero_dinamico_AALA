@@ -10,7 +10,7 @@ def verify():
  manifest=json.loads((DATA/'manifest.json').read_text(encoding='utf8'))
  baseline=json.loads(BASE.read_text(encoding='utf8'))
  reference=json.loads(OCT.read_text(encoding='utf8'))
- assert manifest['corte']=='2026-10'
+ assert manifest['corte']=='2026-11'
  assert hashlib.sha256(BASE.read_bytes()).hexdigest()==manifest['referencia_sha256']
  assert hashlib.sha256(OCT.read_bytes()).hexdigest()==manifest['control_octubre_sha256']
  total=0
@@ -28,6 +28,7 @@ def verify():
   october=[r for r in rows if int(r['mes_num'])==10]
   expected={'totalMes':1,'zonaMes':4,'territorioMes':15,'indicadores':10,'materialesResumen':3,'materialesRaw':12}[logical]
   assert len(october)==expected,(filename,len(october),expected)
+  assert len([r for r in rows if int(r['mes_num'])==11])==expected
   total+=len(rows)
  with (DATA/'total_mes.csv').open(encoding='utf8',newline='') as fh:
   t=next(x for x in csv.DictReader(fh) if x['mes_num']=='10')
@@ -43,5 +44,8 @@ def verify():
  surusic=json.loads((DATA/'surusic_mensual.json').read_text(encoding='utf8'))
  assert close(surusic['10']['ventas'],reference['Agre_TOTAL']['60'])
  assert close(surusic['10']['unidades'],reference['Agre_TOTAL']['61'])
- print(f'OK: octubre 2026, 6 tablas, {total} registros; enero-septiembre intactos y 4 zonas/15 municipios con datos.')
+ assert all('2026|11' in part for part in impact['byZone'].values())
+ assert all('2026|11' in part for part in impact['byMunicipio'].values())
+ assert close(surusic['11']['ventas'],4660) and close(surusic['11']['unidades'],88)
+ print(f'OK: noviembre 2026, 6 tablas, {total} registros; enero-septiembre intactos y 4 zonas/15 municipios con datos.')
 if __name__=='__main__':verify()
