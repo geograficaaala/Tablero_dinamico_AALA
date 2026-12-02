@@ -10,8 +10,8 @@ const cuts = read('data/index/2026/cortes_publicados.json');
 const withoutDashboard = ({dashboard, ...rest}) => rest;
 
 test('nueve meses históricos y seis programas actualizados en octubre', () => {
-  const expectedMonths = Array.from({ length: 10 }, (_, index) => String(index + 1)).sort();
-  assert.deepEqual(Object.keys(cuts).sort(), expectedMonths, 'Deben existir los cortes de enero a octubre de 2026');
+  const expectedMonths = Array.from({ length: 11 }, (_, index) => String(index + 1)).sort();
+  assert.deepEqual(Object.keys(cuts).sort(), expectedMonths, 'Deben existir los cortes de enero a noviembre de 2026');
   assert.equal(official.length, 6, 'Deben existir seis programas institucionales');
   let historicalMetrics = 0;
   for (let month = 1; month <= 9; month++) {
