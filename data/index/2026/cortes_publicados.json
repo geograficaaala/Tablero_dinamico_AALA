@@ -2436,6 +2436,47 @@
     {
       "latestLabel": "Noviembre",
       "periodKey": "2026-11",
+      "score": 97.12045311764439,
+      "sourceSummary": "",
+      "id": "conservando_atitlan",
+      "metrics": [
+        {
+          "acumDisplay": "78,984 / 80,000 litros recolectados",
+          "pct": 98.729785,
+          "pctDisplay": "98.7% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 98.729785,
+          "monthlyDisplay": "8,263 / 6,670 litros recolectados en noviembre · 123.9%",
+          "monthlyPct": 123.88305847076462
+        },
+        {
+          "acumDisplay": "78,983,828 / 80,000,000 litros de agua protegidos",
+          "pct": 98.729785,
+          "pctDisplay": "98.7% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 98.729785,
+          "monthlyDisplay": "8,263,000 / 6,670,000 litros de agua protegidos en noviembre · 123.9%",
+          "monthlyPct": 123.88305847076462
+        },
+        {
+          "acumDisplay": "56,780 / 65,040 jabones producidos",
+          "pct": 87.30012300123,
+          "pctDisplay": "87.3% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 87.30012300123,
+          "monthlyDisplay": "4,400 / 5,420 jabones producidos en noviembre · 81.2%",
+          "monthlyPct": 81.18081180811808
+        },
+        {
+          "acumDisplay": "20,310 / 51,600 jabones vendidos",
+          "pct": 39.36046511627907,
+          "pctDisplay": "39.4% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 39.36046511627907,
+          "monthlyDisplay": "2,560 / 4,300 jabones vendidos en noviembre · 59.5%",
+          "monthlyPct": 59.53488372093023
+        }
+      ]
+    },
+    {
+      "latestLabel": "Noviembre",
+      "periodKey": "2026-11",
       "score": null,
       "sourceSummary": "",
       "id": "educando_para_conservar",
