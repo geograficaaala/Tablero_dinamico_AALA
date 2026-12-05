@@ -100,7 +100,7 @@ function computeStrategicMetrics(){
   const pruebasExpected=expectedPruebasAtCut(months);
   const ventasAccum=sumMonths('ingresos_ventas_q_mes');
   // Lectura anual confirmada para octubre; los períodos anteriores conservan su dato histórico.
-  const velasProdAccum=state.period==='2026-10' ? 730 : (GOALS.velasProducidas||50);
+  const velasProdAccum=state.period>='2026-10' ? 730 : (GOALS.velasProducidas||50);
 
   const colectaProgress=clamp((colectaAccum/GOALS.colectasAnual)*100,0,100);
   const aceiteProgress=clamp((aceiteAccum/GOALS.aceiteAnual)*100,0,100);
