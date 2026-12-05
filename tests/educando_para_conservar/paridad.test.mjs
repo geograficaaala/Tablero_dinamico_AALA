@@ -9,9 +9,9 @@ const total = rows('total_mes.csv');
 const indicadores = rows('institucional_indicadores.csv');
 const metas = rows('metas_referencia_2026.csv');
 
-test('diez meses publicados, noviembre-diciembre sin datos', () => {
-  assert.equal(total.length, 10);
-  assert.deepEqual(total.map(row => row.periodo_clave), Array.from({ length: 10 }, (_, i) => `2026-${String(i + 1).padStart(2, '0')}`));
+test('once meses publicados, diciembre sin datos', () => {
+  assert.equal(total.length, 11);
+  assert.deepEqual(total.map(row => row.periodo_clave), Array.from({ length: 11 }, (_, i) => `2026-${String(i + 1).padStart(2, '0')}`));
 });
 
 test('cifras de septiembre y textos originales', () => {
@@ -23,8 +23,8 @@ test('cifras de septiembre y textos originales', () => {
   assert.ok(row.logros_texto.length > 50);
 });
 
-test('183 registros de indicadores, sin duplicados', () => {
-  assert.equal(indicadores.length, 183);
+test('201 registros de indicadores, sin duplicados', () => {
+  assert.equal(indicadores.length, 201);
   assert.equal(new Set(indicadores.map(r => `${r.periodo_clave}|${r.indicator_id}`)).size, indicadores.length);
   assert.equal(indicadores.filter(r => r.periodo_clave === '2026-09').length, 18);
 });
@@ -91,10 +91,12 @@ test('se incorporó la feria de junio sin atribuir participantes inventados', ()
 
 test('el detalle de octubre distingue asistentes al diplomado de nuevos graduados', () => {
   const detalle=rows('actividades_detalle_2026.csv');
-  assert.equal(detalle.length,18);
+  assert.equal(detalle.length,48);
   assert.equal(detalle.filter(r => r.periodo_clave==='2026-10').length,17);
   assert.ok(detalle.every(r => r.estado==='realizada'));
   const octubre=indicadores.filter(r => r.periodo_clave==='2026-10');
   assert.equal(Number(octubre.find(r => r.indicator_id==='jovenes_formados_diplomado').valor_acumulado),135);
   assert.equal(Number(octubre.find(r => r.indicator_id==='capitales_semilla').valor_acumulado),4);
 });
+
+test('noviembre conserva el cierre pedagógico y registra seguimiento',()=>{ const n=total.find(r=>r.periodo_clave==='2026-11'); assert.equal(Number(n.actividades_campo_mes),5); assert.equal(Number(n.act_monitoreo_reforestadas_mes),4); assert.equal(Number(n.act_tul_mes),1); assert.equal(Number(n.capitales_semilla_mes),0); assert.equal(Number(indicadores.find(r=>r.periodo_clave==='2026-11'&&r.indicator_id==='actividades_campo').valor_acumulado),153); });
