@@ -86,7 +86,7 @@ def validar():
             exigir(numero(octubre, campo) == Decimal(str(esperado)),
                    f'Octubre: {campo} no coincide con el informe o con su actualización documentada')
         with (DATA / 'recoleccion_municipios_2026.csv').open(encoding='utf-8', newline='') as f:
-            municipios = list(csv.DictReader(f))
+            municipios = [r for r in csv.DictReader(f) if r['mes_clave'] == '2026-10']
         with (DATA / 'recoleccion_inmuebles_octubre_2026.csv').open(encoding='utf-8', newline='') as f:
             inmuebles = list(csv.DictReader(f))
         exigir(len(municipios) == 10, 'Octubre: faltan municipios')
@@ -94,6 +94,17 @@ def validar():
         exigir(sum(numero(r, 'litros_reportados') for r in municipios) == Decimal('7072'), 'Octubre: el total municipal no coincide')
         exigir(sum(numero(r, 'inmuebles_con_entrega') for r in municipios) == numero(octubre, 'inmuebles_atendidos_mes'), 'Octubre: número de establecimientos diferente')
         exigir(sum(numero(r, 'litros_reportados') > 0 for r in inmuebles) == numero(octubre, 'inmuebles_atendidos_mes'), 'Octubre: entregas positivas diferentes')
+    if '2026-11' in periodos:
+        noviembre = next(r for r in datos if r['mes_clave'] == '2026-11')
+        municipios = [r for r in leer('recoleccion_municipios_2026.csv') if r['mes_clave'] == '2026-11']
+        inmuebles = leer('recoleccion_inmuebles_noviembre_2026.csv')
+        exigir(len(municipios) == 10 and len(inmuebles) == 148, 'Noviembre: cobertura incompleta')
+        exigir(sum(numero(r, 'litros_reportados') for r in municipios) == numero(noviembre, 'litros_aceite_recolectados_mes'), 'Noviembre: total municipal incorrecto')
+        exigir(sum(numero(r, 'litros_reportados') > 0 for r in inmuebles) == numero(noviembre, 'inmuebles_atendidos_mes'), 'Noviembre: entregas positivas diferentes')
+        for municipio in municipios:
+            detalle = [r for r in inmuebles if r['municipio'] == municipio['municipio']]
+            exigir(len(detalle) == numero(municipio, 'inmuebles_con_registro'), 'Noviembre: registros incompletos')
+            exigir(sum(numero(r, 'litros_reportados') for r in detalle) == numero(municipio, 'litros_suma_detalle'), 'Noviembre: detalle incorrecto')
     claves = [r['clave'] for r in metas]
     exigir(len(claves) == len(set(claves)) == 18, 'Deben existir 18 metas oficiales sin duplicados')
     exigir(next((r['valor'] for r in metas if r['clave'] == 'pruebasMeses'), '') == '3|4|5', 'Revisar meses de pruebas')
