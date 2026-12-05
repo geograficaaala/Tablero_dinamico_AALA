@@ -56,6 +56,13 @@ def check():
     assert '2026-10' in published, 'Octubre no está publicado'
     assert len(notes) >= 10, 'Faltan notas de octubre'
     assert any(n['periodo'] == '2026-09' and n['nota'] == REF['notas_originales']['2026-09'] for n in notes), 'Cambió la nota de septiembre'
+    nov = [a for a in activities if a['periodo'] == '2026-11']
+    assert len(nov) == 7
+    assert Counter(a['componente'] for a in nov) == Counter({'asistencias': 1, 'estudios': 1, 'pirdes': 1, 'reuniones': 4})
+    assert sum(a['estado'] == 'confirmado' for a in nov) == 2
+    assert all(a['componente'] == 'reuniones' for a in nov if a['estado'] == 'confirmado')
+    assert {k['componente']: int(k['valor_publicado']) for k in kpis if k['periodo'] == '2026-11'} == {'estudios':5,'pirdes':3,'asistencias':24,'reuniones':10,'capacidad':18}
+    assert '2026-11' in published and '2026-12' not in published
     print(f'OK: {len(baseline)} actividades originales, 45 indicadores comparados y cinco metas de referencia. Períodos publicados: {len(published)}.')
 
 
