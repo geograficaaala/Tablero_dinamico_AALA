@@ -530,7 +530,7 @@ const MONTH_NAMES = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','A
 const APP_ROOT = new URL('../../', import.meta.url);
 let descriptions = [];
 let officialMonths = {};
-let selectedMonth = 10;
+let selectedMonth = null;
 const finite = value => typeof value === 'number' && Number.isFinite(value);
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 function makeProgram(descriptor, month) {
@@ -636,8 +636,12 @@ function renderProgramMonth(month){
   const valid=data.filter(p=>finite(p.score));
   if(valid.length===descriptions.length) {
     renderSummary(valid);
+    for (const id of ['kpiLatest', 'kpiLatestHero']) {
+      const node = document.getElementById(id);
+      if (node) node.textContent = MONTH_NAMES[month - 1];
+    }
   } else {
-    const latestText=valid.length ? MONTH_NAMES[month-1] : 'Sin datos';
+    const latestText=data.some(p=>p.periodKey) ? MONTH_NAMES[month-1] : 'Sin datos';
     for(const id of ['kpiLatest','kpiLatestHero']) {
       const node=document.getElementById(id);
       if(node) node.textContent=latestText;
@@ -675,16 +679,18 @@ window.addEventListener('pageshow', () => {
 
 async function init(){
   const monthLabel = document.getElementById('programMonthLabel');
-  if (monthLabel) monthLabel.textContent = 'Tarjetas institucionales a octubre de 2026.';
+  if (monthLabel) monthLabel.textContent = 'Cargando tarjetas institucionales…';
   try{
     const [catalogResponse, cutsResponse] = await Promise.all([
       fetch(new URL('../../config/index/indicadores_institucionales_2026.json', import.meta.url)),
-      fetch(new URL('../../data/index/2026/cortes_publicados.json', import.meta.url))
+      fetch(new URL('../../data/index/2026/cortes_publicados.json', import.meta.url), { cache: 'no-cache' })
     ]);
     if (!catalogResponse.ok || !cutsResponse.ok) throw Error('No se pudo cargar la información institucional.');
     descriptions = await catalogResponse.json();
     officialMonths = await cutsResponse.json();
-    renderProgramMonth(10);
+    const latestMonth = Math.max(...Object.keys(officialMonths).map(Number).filter(month => month >= 1 && month <= 12 && officialMonths[String(month)]?.length));
+    if (!Number.isFinite(latestMonth)) throw Error('No hay cortes publicados.');
+    renderProgramMonth(latestMonth);
     await initCoverageMap();
   } catch(error){
     console.error(error);
