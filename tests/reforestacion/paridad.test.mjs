@@ -28,7 +28,7 @@ const complementary=csv(load('data/reforestacion/2026/actividades_complementaria
   assert.equal(Number(months.find(r=>r.periodo_clave==='2026-09').ha_monitoreadas_kpi_acum),17.97);
  });
  test('nueve indicadores complementarios por mes original',()=>{
-  for(let m=1;m<=10;m++)assert.equal(complementary.filter(r=>r.periodo_clave===`2026-${String(m).padStart(2,'0')}`).length,9);
+  for(let m=1;m<=11;m++)assert.equal(complementary.filter(r=>r.periodo_clave===`2026-${String(m).padStart(2,'0')}`).length,9);
  });
  test('metas anuales y mensuales separadas',()=>{
   const metas=csv(load('data/reforestacion/2026/metas_referencia_2026.csv'));
@@ -39,7 +39,7 @@ const complementary=csv(load('data/reforestacion/2026/actividades_complementaria
   assert.ok(months.every(r=>Math.abs(Number(r.pct_meta_arboles)-Number(r.arboles_sembrados_acum)/90000)<1e-10));
   const institucional=csv(load('data/reforestacion/2026/indicadores_institucionales_2026.csv'));
   const arboles=institucional.filter(r=>r.subindicador_id==='arboles_sembrados');
-  assert.equal(arboles.length,10);
+  assert.equal(arboles.length,11);
   assert.ok(arboles.every(r=>Number(r.meta_anual)===90000));
   assert.ok(arboles.every(r=>Math.abs(Number(r.pct_meta_anual)-Number(r.valor_acumulado)/90000)<1e-10));
   assert.ok(complementary.every(r=>r.meta_mensual!==undefined));
@@ -49,7 +49,7 @@ const complementary=csv(load('data/reforestacion/2026/actividades_complementaria
  });
  test('todos los meses publicados están aprobados y sin alertas de estimación',()=>{
   const origin=csv(load('data/reforestacion/2026/procedencia_2026.csv'));
-  assert.equal(origin.length,10);
+  assert.equal(origin.length,11);
   assert.ok(origin.every(r=>r.aprobado_para_publicacion==='true'));
   assert.ok(origin.every(r=>!/estimaci|provisional|sin respaldo|sin informe/i.test(r.tipo_fuente+' '+r.detalle_fuente+' '+r.alerta_original)));
   const approved=months.filter(r=>Number(r.mes_num)>=7);
@@ -63,7 +63,7 @@ const complementary=csv(load('data/reforestacion/2026/actividades_complementaria
   assert.equal(catalog.length,13);
   assert.equal(new Set(catalog.map(r=>r.indicador_id)).size,13);
   assert.equal(periods.length,12);
-  assert.equal(periods.filter(r=>r.publicado==='true').length,10);
+  assert.equal(periods.filter(r=>r.publicado==='true').length,11);
   assert.equal(contract.estado_datos,'aprobados_para_publicacion');
  });
  test('estructura y rutas de módulos contra repo real',()=>{

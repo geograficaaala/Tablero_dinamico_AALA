@@ -30,7 +30,7 @@ vm.runInContext(src,ctx,{timeout:6000});
 await new Promise(resolve=>setTimeout(resolve,300));
 
 test('la carga inicial renderiza cifras y metas desde CSV',()=>{
-  assert.match(element('kpiGrid').innerHTML,/30\.00 ha|30,00 ha/);
+  assert.match(element('kpiGrid').innerHTML,/35\.00 ha|35,00 ha/);
   assert.match(element('kpiGrid').innerHTML,/90,000|90000/);
   assert.match(element('kpiComplementGrid').innerHTML,/Seguimiento cartográfico de mapas/);
   assert.equal(element('sourceBanner').textContent,'');
