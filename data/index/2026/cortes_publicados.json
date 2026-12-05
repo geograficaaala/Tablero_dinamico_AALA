@@ -2432,6 +2432,48 @@
           "monthlyPct": 180.48553086419753
         }
       ]
+    },
+    {
+      "latestLabel": "Noviembre",
+      "periodKey": "2026-11",
+      "score": null,
+      "sourceSummary": "",
+      "id": "educando_para_conservar",
+      "metrics": [
+        {
+          "acumDisplay": "7/7 módulos desarrollados",
+          "pct": 100.0,
+          "pctDisplay": "100.0% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 100.0,
+          "monthlyDisplay": "Objetivo alcanzado en septiembre",
+          "monthlyPct": null
+        },
+        {
+          "acumDisplay": "7/7 módulos desarrollados",
+          "pct": 100.0,
+          "pctDisplay": "100.0% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 100.0,
+          "monthlyDisplay": "Objetivo alcanzado en septiembre",
+          "monthlyPct": null
+        },
+        {
+          "acumDisplay": "12/12 momentos formativos desarrollados",
+          "pct": 100.0,
+          "pctDisplay": "100.0% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 100.0,
+          "monthlyDisplay": "Objetivo alcanzado en octubre",
+          "monthlyPct": null
+        },
+        {
+          "acumDisplay": "153 / 128 actividades",
+          "pct": 119.53125,
+          "pctDisplay": "119.5% de avance acumulado hasta noviembre contra la meta anual",
+          "barPct": 119.53125,
+          "monthlyDisplay": "Objetivo alcanzado en septiembre · 5 actividades de seguimiento en noviembre",
+          "monthlyPct": null
+        }
+      ],
+      "scoreHeader": "Objetivos del período alcanzados"
     }
   ]
 }
