@@ -11,13 +11,13 @@ def rows(name):
 
 periods=rows('periodos_2026.csv')
 assert [int(p['mes']) for p in periods]==list(range(1,13))
-assert [int(p['mes']) for p in periods if p['estado']=='publicado']==list(range(2,11))
+assert [int(p['mes']) for p in periods if p['estado']=='publicado']==list(range(2,12))
 assert len(rows('metas_anuales_2026.csv'))==8
 for meta in rows('metas_anuales_2026.csv'):
     assert int(meta['meta_anual'])==REF['ANNUAL_GOALS'][meta['indicador']]
 
 results=rows('resultados_mensuales_2026.csv')
-assert len(results)==72
+assert len(results)==80
 seen=set()
 for row in results:
     key=(int(row['mes']),row['indicador'])
@@ -31,6 +31,11 @@ for row in results:
         result,annual=expected[key[1]]
         assert row['resultado_mes']==result and row['acumulado']==annual,(key,row)
         assert row['meta_mensual']==previous['meta_mensual']
+    elif key[0]==11:
+        goal=REF['ANNUAL_GOALS'][key[1]]
+        previous=next(r for r in results if r['mes']=='10' and r['indicador']==key[1])
+        assert int(row['acumulado'])==max(goal,int(previous['acumulado']))
+        assert int(row['resultado_mes'] or 0)==int(row['acumulado'])-int(previous['acumulado'])
     else:
         old=REF['MONTHLY_DATA'][str(key[0])]
         assert int(row['acumulado'])==old['annual'][key[1]]
@@ -41,7 +46,7 @@ for row in results:
             assert int(row['meta_mensual'])==old['monthly'][key[1]+'Goal']
 
 jornadas=rows('jornadas_2026.csv')
-assert len(jornadas)==len(REF['EVENTS'])==21
+assert len(jornadas)==22 and len(REF['EVENTS'])==21
 for row,original in zip(jornadas,REF['EVENTS']):
     for column,source in [('mes','month'),('fecha','date'),('municipio','municipio'),('sitio','sitio'),('actividad','actividad'),('semillero_participantes','semillero'),('coordenadas','coords')]:
         value=int(row[column]) if column=='mes' else row[column]
@@ -49,12 +54,14 @@ for row,original in zip(jornadas,REF['EVENTS']):
 
 analysis=rows('analisis_mensual_2026.csv')
 details=rows('analisis_detalles_2026.csv')
-assert len(analysis)==9 and len(details)==27
+assert len(analysis)==10 and len(details)==30
 for row in analysis:
     if int(row['mes'])<=9:
         original=REF['MONTHLY_ANALYSIS'][str(row['mes'])]
         assert row['titular']==original['headline']
         assert row['descripcion']==original['body']
+    elif int(row['mes'])==11:
+        assert 'Meta alcanzada' in row['titular']
     else:
         assert 'dos jornadas' in row['titular']
 for row in details:
@@ -64,4 +71,5 @@ for row in details:
     else:
         assert row['categoria'] and row['detalle']
 
-print('OK: 64 registros históricos fieles al original, 8 nuevos registros de octubre, 18 jornadas realizadas, 21 programadas en el año y 9 análisis.')
+assert jornadas[-1]['mes']=='11' and jornadas[-1]['fecha']=='25-nov'
+print('OK: histórico intacto y ocho metas anuales alcanzadas al cierre de noviembre.')
