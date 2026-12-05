@@ -34,16 +34,16 @@ def check():
     metas = read_csv('metas_referencia_2026.csv')
     details = read_csv('actividades_detalle_2026.csv')
     metadata = read_csv('metadata_publicacion.csv')
-    assert len(actual_total) == 10
-    assert len(actual_indicators) == len(source['indicadores']) + 18
+    assert len(actual_total) == 11
+    assert len(actual_indicators) == len(source['indicadores']) + 36
     assert len(metas) == 18
-    assert len(details) == 18
-    assert len(metadata) == 1 and metadata[0]['latest_period'] == '2026-10'
+    assert len(details) == 48
+    assert len(metadata) == 1 and metadata[0]['latest_period'] == '2026-11'
 
     old_totals = {row['periodo_clave']: row for row in source['total']}
     for row in actual_total:
         period = row['periodo_clave']
-        if period == '2026-10':
+        if period >= '2026-10':
             continue
         before = old_totals[period]
         permitted = {'is_latest_data_month'}
@@ -61,7 +61,7 @@ def check():
     allowed_fields = {'valor_acumulado', 'pct_meta_anual', 'pct_vs_esperado'}
     for row in actual_indicators:
         period = row['periodo_clave']
-        if period == '2026-10':
+        if period >= '2026-10':
             continue
         old = originals[(period, row['indicator_id'])]
         permitted = {'is_latest_data_month'}
@@ -79,8 +79,8 @@ def check():
 
     june = next(row for row in actual_total if row['periodo_clave'] == '2026-06')
     october = next(row for row in actual_total if row['periodo_clave'] == '2026-10')
-    assert all(row['is_latest_data_month'] == ('True' if row['periodo_clave'] == '2026-10' else 'False') for row in actual_total)
-    assert all(row['is_latest_data_month'] == ('True' if row['periodo_clave'] == '2026-10' else 'False') for row in actual_indicators)
+    assert all(row['is_latest_data_month'] == ('True' if row['periodo_clave'] == '2026-11' else 'False') for row in actual_total)
+    assert all(row['is_latest_data_month'] == ('True' if row['periodo_clave'] == '2026-11' else 'False') for row in actual_indicators)
     assert int(float(june['act_ferias_mes'])) == 2
     assert int(float(june['actividades_campo_mes'])) == 22
     expected = {'actividades_campo_mes': 15, 'act_reforestacion_mes': 2, 'act_monitoreo_reforestadas_mes': 5,
@@ -102,12 +102,17 @@ def check():
     assert int(float(oct_ind['jovenes_formados_diplomado']['valor_acumulado'])) == 135
     assert int(float(oct_ind['propuestas_juveniles']['valor_acumulado'])) == 13
     assert next(row for row in actual_total if row['periodo_clave'] == '2026-09')['is_latest_data_month'] == 'False'
-    assert october['is_latest_data_month'] == 'True'
+    assert october['is_latest_data_month'] == 'False'
+    nov = next(row for row in actual_total if row['periodo_clave'] == '2026-11')
+    assert int(nov['actividades_campo_mes']) == 5
+    assert int(nov['act_monitoreo_reforestadas_mes']) == 4
+    assert int(nov['act_tul_mes']) == 1
+    assert int(nov['capitales_semilla_mes']) == 0
     cuts = json.loads(INDICE.read_text(encoding='utf-8'))
     card = next(item for item in cuts['10'] if item['id'] == 'educando_para_conservar')
     assert len(card['metrics']) == 4 and card['metrics'][3]['acumDisplay'] == '148 / 128 actividades'
     assert all(c['id'] != 'educando_para_conservar' or len(c['metrics']) == 4 for records in cuts.values() for c in records)
-    print('OK: 10 meses, 183 indicadores, 18 actividades documentadas, 4 capitales entregados y feria del 10 de junio incorporada.')
+    print('OK: 11 meses, 201 indicadores, actividades documentadas, 4 capitales entregados y feria del 10 de junio incorporada.')
 
 
 if __name__ == '__main__':
