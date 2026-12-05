@@ -46,7 +46,7 @@ export function getTulMonth(data,month){
   if(!data.available.includes(month))return null;
   const m=data.monthly[month];
   const annual=INDICATORS.map(cfg=>({...cfg,value:m[cfg.id].annual,goal:data.goals[cfg.id],pct:percent(m[cfg.id].annual,data.goals[cfg.id])}));
-  const monthly=INDICATORS.filter(cfg=>cfg.monthly).map(cfg=>({...cfg,value:m[cfg.id].value,goal:m[cfg.id].goal,pct:percent(m[cfg.id].value,m[cfg.id].goal,true)}));
+  const monthly=INDICATORS.filter(cfg=>cfg.monthly).map(cfg=>({...cfg,value:m[cfg.id].value,goal:m[cfg.id].goal,pct:percent(m[cfg.id].value,m[cfg.id].goal,true),achieved:month===11&&m[cfg.id].annual>=data.goals[cfg.id]}));
   const territory=Object.entries(data.events.filter(e=>e.month<=month&&data.available.includes(e.month)&&!e.municipio.includes('Por confirmar')).reduce((acc,e)=>{acc[e.municipio]=(acc[e.municipio]||0)+1;return acc;},{})).sort((a,b)=>b[1]-a[1]);
   return {annual,monthly,territory,analysis:data.analysis[month]};
 }
