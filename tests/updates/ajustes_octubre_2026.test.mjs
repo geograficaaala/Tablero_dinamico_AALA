@@ -17,9 +17,9 @@ test('Conservando octubre: 730 velas vendidas en el mes y 730 velas en el indica
   assert.equal(september.metasAnuales.find(item => item.id === 'velas-prod').value, '50');
 });
 
-test('Conservando: gráficos anuales de velas toman 730 solo en octubre', () => {
+test('Conservando: gráficos anuales de velas conservan 730 desde octubre mientras no haya nuevos datos de producción', () => {
   const js = read('src/programs/conservando_atitlan/dashboard.mjs');
-  assert.match(js, /metricId==='velas-prod'.*state\.period==='2026-10'\?730/);
+  assert.match(js, /metricId==='velas-prod'.*state\.period>='2026-10'\?730/);
 });
 
 test('Reforestando: supervivencia octubre 71%, septiembre 68%', () => {
