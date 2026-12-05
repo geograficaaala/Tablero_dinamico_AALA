@@ -37,8 +37,8 @@ test('agosto y septiembre mantienen ajustes históricos sin recalcularlos', () =
 });
 
 test('filtros históricos acumulados, mensuales, componentes y búsqueda', () => {
-  assert.equal(controller.periodos.length, 10);
-  assert.equal(controller.ultimoPeriodo, '2026-10');
+  assert.equal(controller.periodos.length, 11);
+  assert.equal(controller.ultimoPeriodo, '2026-11');
   assert.equal(controller.actividadesMes('2026-09').length, records.actividades.filter(row => row.periodo === '2026-09').length);
   assert.equal(controller.actividades('2026-09', { componente: 'todos' }).length, 102);
   assert.equal(controller.actividades('2026-09', { componente: 'estudios', estado: 'confirmado' }).length, 10);
@@ -88,4 +88,13 @@ test('octubre conserva el histórico y añade diez actividades con clasificació
   assert.equal(oct.filter(row => row.componente==='reuniones' && row.estado==='confirmado').length,0);
   assert.equal(controller.actividades('2026-10',{componente:'todos'}).length,112);
   assert.equal(Number(((120+5/6*100+3/5*100+24/20*100)/4).toFixed(1)),95.8);
+});
+
+test('noviembre alcanza la meta CODEMA y conserva los demás acumulados', () => {
+  assert.deepEqual(Object.fromEntries(controller.indicadores('2026-11').map(r => [r.componente,r.valor_publicado])), {estudios:5,pirdes:3,asistencias:24,reuniones:10,capacidad:18});
+  const nov = controller.actividadesMes('2026-11');
+  assert.equal(nov.length,7);
+  assert.equal(nov.filter(r => r.estado==='confirmado' && r.componente==='reuniones').length,2);
+  assert.equal(nov.filter(r => r.estado==='confirmado').length,2);
+  assert.equal(controller.actividades('2026-11',{componente:'todos'}).length,119);
 });
