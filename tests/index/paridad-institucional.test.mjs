@@ -137,3 +137,11 @@ test('octubre de Siembra de Tul conserva las descripciones institucionales y com
   assert.equal(oct.metrics[1].monthlyPct,null);
   assert.equal(oct.score,null);
 });
+
+test('noviembre contiene los seis programas y Tul con meta alcanzada',()=>{
+  assert.equal(cuts['11'].length,6);
+  const tul=cuts['11'].find(x=>x.id==='manejo_tul');
+  assert.equal(tul.score,100);
+  assert.equal(tul.scoreHeader,'Meta alcanzada');
+  assert.ok(tul.metrics.every(m=>m.pct===100));
+});
